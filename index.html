@@ -1080,16 +1080,7 @@
     });
 
     // Copiar bloque limpio para Blogger (Vista HTML)
-    function copyForBlogger() {
-      const styleBlock = document.querySelector('style').outerHTML;
-      const contentBlock = document.getElementById('articlesColumn').innerHTML;
-      const bloggerSnippet = `<!-- Código listo para pegar en Blogger: Nueva Entrada -> Vista HTML -->\n${styleBlock}\n<div style="max-width:900px;margin:0 auto;">\n${contentBlock}\n</div>`;
-      navigator.clipboard.writeText(bloggerSnippet).then(() => {
-        showToast('¡Código HTML copiado! Pégalo en Blogger (Vista HTML).');
-      }).catch(() => {
-        showToast('No se pudo copiar automáticamente; abre este archivo en un editor de texto.');
-      });
-    }
+   
 
     function showToast(msg) {
       const t = document.getElementById('toast');
